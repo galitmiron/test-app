@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <section class="section">
+            <h1>Counter</h1>
+            <p class="sub">Live Reload + עיצוב + לוגיקה + כלי אמיתי</p>
+            <div class="counter-display" id="counter">0</div>
+            <div class="buttons">
+                <button class="primary" id="increment">+1</button>
+                <button id="decrement">−1</button>
+                <button class="danger" id="reset">Reset</button>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>מחשבון הכנסות</h2>
+            <div class="grid-2">
+                <div class="field">
+                    <label>מחיר טיפול (₪)</label>
+                    <input id="price" type="number" value="250" min="0">
+                </div>
+                <div class="field">
+                    <label>לקוחות ביום</label>
+                    <input id="clientsPerDay" type="number" value="5" min="0">
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="field">
+                    <label>ימים בחודש</label>
+                    <input id="daysPerMonth" type="number" value="12" min="0">
+                </div>
+                <div class="field">
+                    <label>מודל</label>
+                    <select id="model">
+                        <option value="split">חלוקה 50/50</option>
+                        <option value="fixed">תשלום קבוע</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="field" id="fixedWrap" style="display:none;">
+                <label>עלות קבועה ליום (₪)</label>
+                <input id="fixedCostPerDay" type="number" value="350" min="0">
+            </div>
+
+            <div class="kpi">
+                <span class="kpi-label">הכנסה חודשית נטו</span>
+                <div class="value" id="monthlyIncome">—</div>
+                <div class="hint" id="monthlyHint">הזיני ערכים לחישוב</div>
+            </div>
+        </section>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
